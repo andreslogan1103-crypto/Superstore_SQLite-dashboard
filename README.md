@@ -77,11 +77,11 @@ Add these visuals:
 
 Complete this section after you build the dashboard. Use a number from your own query results in each statement.
 
-- **Revenue:** The business generated $[amount] in total revenue.
-- **Profitability:** Overall profit was $[amount], a [percentage]% profit margin.
-- **Category insight:** [category] led revenue, while [category] generated the highest profit margin.
-- **Regional insight:** [region] was the strongest region by [revenue/profit].
-- **Discount insight:** [discount band] had the weakest profit margin, suggesting discount policy should be reviewed.
+- **Revenue:** The business generated $[2.30M] in total revenue.
+- **Profitability:** Overall profit was $[286.40K], a [12.47%]% profit margin.
+- **Category insight:** [technology] led revenue, while [consumer] generated the highest profit margin.
+- **Regional insight:** [central] was the strongest region by [revenue/profit].
+- **Discount insight:** [Home Office] had the weakest profit margin, suggesting discount policy should be reviewed.
 
 ## Recommendations
 
