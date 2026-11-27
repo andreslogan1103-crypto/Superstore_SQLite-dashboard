@@ -75,8 +75,6 @@ Add these visuals:
 
 ## Key findings
 
-Complete this section after you build the dashboard. Use a number from your own query results in each statement.
-
 - **Revenue:** The business generated $[2.30M] in total revenue.
 - **Profitability:** Overall profit was $[286.40K], a [12.47%]% profit margin.
 - **Category insight:** [technology] led revenue, while [consumer] generated the highest profit margin.
